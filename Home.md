@@ -1,5 +1,7 @@
 # How to export a map
 
+For atlas.plan-ops.fr/maps.plan-ops.fr you may [create an issue to add a new map](https://github.com/jetelain/GameMapStorage.Arma3/issues/new?assignees=jetelain&labels=new+map&projects=&template=ask-for-a-new-arma-3-map.md&title=Add+new+map+%5Bname+of+the+map%5D) or export it your self than ask for integration of the package.
+
 ## Create a layer package
 
 A layer package is a zip file that can be imported into a GameMapStorage instance / atlas.plan-ops.fr
@@ -24,7 +26,9 @@ Note: You need a computer with at least 8 GB of memory (exporter will need up to
 
 ## Import on atlas.plan-ops.fr
 
-Contact GrueArbre on [Discord](https://discord.gg/neyBGgV4v8). Use a service such as [We Transfer](https://wetransfer.com/), or a Cloud Storage, if the file is too big for Discord.
+Contact GrueArbre on [Discord](https://discord.gg/neyBGgV4v8), or [create a GitHub issue](https://github.com/jetelain/GameMapStorage.Arma3/issues/new?assignees=jetelain&labels=new+map&projects=&template=ask-for-a-new-arma-3-map.md&title=Add+new+map+%5Bname+of+the+map%5D).
+
+Use a service such as [We Transfer](https://wetransfer.com/), or a Cloud Storage, if the file is too big for Discord or gitHub.
 
 ## Import on a custom GameMapStorage instance
 
