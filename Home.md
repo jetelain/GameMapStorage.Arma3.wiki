@@ -2,6 +2,8 @@
 
 For atlas.plan-ops.fr/maps.plan-ops.fr you may [create an issue to add a new map](https://github.com/jetelain/GameMapStorage.Arma3/issues/new?assignees=jetelain&labels=new+map&projects=&template=ask-for-a-new-arma-3-map.md&title=Add+new+map+%5Bname+of+the+map%5D) or export it your self than ask for integration of the package.
 
+See also [GameMapStorage documentation](https://github.com/jetelain/GameMapStorage/wiki)
+
 ## Create a layer package
 
 A layer package is a zip file that can be imported into a GameMapStorage instance / atlas.plan-ops.fr
