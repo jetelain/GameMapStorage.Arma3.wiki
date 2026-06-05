@@ -8,9 +8,9 @@ See also [GameMapStorage documentation](https://github.com/jetelain/GameMapStora
 
 A layer package is a zip file that can be imported into a GameMapStorage instance / atlas.plan-ops.fr
 
-Note: You need a computer with at least 8 GB of memory (exporter will need up to 2GB to be added to game requirements).
+Note: You need a computer with at least 16 GB of memory (exporter will need up to 8GB to be added to game requirements).
 
-1. Download Export 2.0 mod on Workshop : https://steamcommunity.com/sharedfiles/filedetails/?id=3243017194
+1. Download Export 2.2 mod on Workshop : https://steamcommunity.com/sharedfiles/filedetails/?id=3243017194
 
 2. Disable Battleye, Launch Arma3 with CBA_A3, ACE, the Export mod and all additonal mods required for map to export. 
 
@@ -18,13 +18,11 @@ Note: You need a computer with at least 8 GB of memory (exporter will need up to
 
 4. Open Eden Editor, place any unit on map, ensures that difficulty is set to veteran (to avoid any marker on map), and launch mission
 
-5. Open map, disable satellite view / textures, place cursor out of map surface, and hit key `Home` (Might be ↖, ◤, ⇱, Pos1, or something like that), "Taking screenshots..." should be displayed, and map should be moving
+5. Hit key `Home` (Might be ↖, ◤, ⇱, Pos1, or something like that), "Taking screenshots..." should be displayed, and map should be displayed and moving
 
-6. Wait for up to 10 minutes (Altis took 7 minutes on my computer) until "It's done" is displayed
+6. Wait for up to 3 hours (Statis: 30 minutes, Altis: 3 hours) until "It's done" is displayed
 
 7. Close game, open `%USERPROFILE%\Arma3MapExporter` with explorer, all data is ready.
-
-8. Zip the content of the map directory (the zip should contains index.json, base.png and hires.png)
 
 ## Import on atlas.plan-ops.fr
 
